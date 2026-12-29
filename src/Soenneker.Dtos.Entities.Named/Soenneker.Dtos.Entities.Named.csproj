@@ -46,6 +46,6 @@
     </ItemGroup>
 
     <ItemGroup>
-        <PackageReference Include="Soenneker.Dtos.Entities" Version="11.0.78" />
+        <PackageReference Include="Soenneker.Dtos.Entities" Version="11.0.80" />
     </ItemGroup>
 </Project>
